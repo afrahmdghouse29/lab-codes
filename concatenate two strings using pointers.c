@@ -21,6 +21,6 @@ s1++;
 s2++;
 }
 *s1='\0';
-printf("concentrated string:%s",str1);
+printf("concatenate string:%s",str1);
 return 0;
 }
